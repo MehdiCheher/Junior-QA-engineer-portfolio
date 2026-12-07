@@ -23,6 +23,10 @@ I am an aspiring Junior QA Engineer with a Mechatronics Engineering background. 
 
 I have completed learning courses in Python, JavaScript, TypeScript, and SQL through Scrimba. My TypeScript learning did not include the React and Express sections. These courses represent learning, not professional certification or professional QA experience.
 
+## Test execution and review
+
+See the [QA portfolio execution and review report](./QA-REVIEW.md) for the checks completed, blocked, and still pending. The report intentionally does not claim that unexecuted tests passed.
+
 ## How to review this portfolio
 
 1. Start with the manual testing project to see how requirements are translated into scenarios and test cases.
