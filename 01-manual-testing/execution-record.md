@@ -34,4 +34,5 @@ The statuses below reflect the results reported by the tester during guided manu
 - These results are based on the tester's reported observations; they have not been independently reproduced or observed by a reviewer.
 - No defects were reported during this execution.
 - Add genuine screenshots for the test cases to the repository and link them here when available.
-- Environment recorded: Opera GX on Windows 10. The exact Opera GX version and individual execution dates are not available.
+- Environment recorded: browser type Other; browser Opera GX; operating system Windows 11. The exact Opera GX version and individual execution dates are not available.
+- Screenshot evidence has been captured/saved by the tester but is not yet present in the repository.
