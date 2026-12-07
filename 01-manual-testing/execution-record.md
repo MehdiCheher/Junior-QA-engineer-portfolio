@@ -1,7 +1,7 @@
 # Manual Test Execution Record
 
 **Application:** SauceDemo (https://www.saucedemo.com/)  
-**Environment:** Browser type: Other; browser: Opera GX (exact version not recorded); operating system: Windows 11
+**Environment:** Browser: Opera GX ; operating system: Windows 11
 **Evidence:** Screenshot evidence is available and will be uploaded to the repository
 
 ## Execution results
