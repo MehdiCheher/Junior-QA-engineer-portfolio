@@ -1,47 +1,26 @@
-# 01 – Manual testing: e-commerce application
+# Manual Testing — SauceDemo
 
-## Application under test
-[ SauceDemo ](https://www.saucedemo.com/) is a demo shopping application intended for software testing practice.
-
-This project focuses on the customer journey: signing in, browsing products, managing the cart, and completing checkout. Testing is performed against the publicly available demo application; behaviour may change over time.
+## Objective
+Practise requirements-based manual testing on the public demo e-commerce application [SauceDemo](https://www.saucedemo.com/).
 
 ## Scope
+- Login with valid and invalid credentials
+- Product inventory and sorting
+- Shopping cart
+- Checkout form validation and order completion
 
-**In scope**
-- Login validation
-- Product listing and sorting
-- Adding and removing cart items
-- Cart contents and navigation
-- Checkout form validation
-- Order completion confirmation
+## Deliverables
+- [Test plan](test-plan.md)
+- [Test scenarios](test-scenarios.md)
+- [Test cases](test-cases.md)
+- [Bug report template](bug-report-template.md)
+- [Execution record](execution-record.md)
 
-**Out of scope**
-- Payment-provider integration
-- Real customer accounts or personal data
-- Load, security, accessibility certification, or cross-browser coverage beyond explicitly recorded checks
+## How to use this project
+1. Read the test plan and scope.
+2. Review the scenarios and detailed test cases.
+3. Execute the tests manually on the demo site.
+4. Record actual results and status in the execution record.
+5. If an issue is observed, reproduce it and document it using the bug report template.
 
-## Project documents
-
-- [Test plan](./test-plan.md)
-- [Test scenarios](./test-scenarios.md)
-- [Test cases](./test-cases.md)
-- [Bug report template](./bug-report-template.md)
-- [Execution record](./execution-record.md)
-
-## Test data
-
-The demo application provides public test accounts. Use the credentials displayed by the application or its login page. Do not use personal passwords or real customer information.
-
-## Execution discipline
-
-Test cases are initially marked **Not Run**. Update status, actual result, date, browser, and evidence only after executing each case. A defect report should describe an observed and reproducible issue; do not report expected demo limitations as bugs without confirming the requirement.
-
-## Environment record
-
-Fill this in when executing:
-- Date:
-- Operating system:
-- Browser and version:
-- Application URL:
-- Tester:
-- Build/version (if shown):
+**Honesty note:** The execution record starts as Not Run. Update it only after real execution. No defects or passing results are claimed in advance.
