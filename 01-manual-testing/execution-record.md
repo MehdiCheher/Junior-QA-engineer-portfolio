@@ -1,7 +1,7 @@
 # Manual Test Execution Record
 
 **Application:** SauceDemo (https://www.saucedemo.com/)  
-**Environment:** Browser, browser version, and operating system not recorded  
+**Environment:** Opera GX (exact version not recorded), Windows 10  
 **Execution date:** Individual execution dates not recorded; results reported on 7 December 2026  
 **Evidence:** Screenshot files have not yet been added to the repository
 
@@ -35,4 +35,4 @@ The statuses below reflect the results reported by the tester during guided manu
 - These results are based on the tester's reported observations; they have not been independently reproduced or observed by a reviewer.
 - No defects were reported during this execution.
 - Add genuine screenshots for the test cases to the repository and link them here when available.
-- Record the browser name/version, operating system, and actual execution dates if those details are still available.
+- Environment recorded: Opera GX on Windows 10. The exact Opera GX version and individual execution dates are not available.
