@@ -1,8 +1,7 @@
 # Manual Test Execution Record
 
 **Application:** SauceDemo (https://www.saucedemo.com/)  
-**Environment:** Opera GX (exact version not recorded), Windows 10  
-**Execution date:** Individual execution dates not recorded; results reported on 7 December 2026  
+**Environment:** Opera GX (exact version not recorded), Windows 11 
 **Evidence:** Screenshot files have not yet been added to the repository
 
 ## Execution results
