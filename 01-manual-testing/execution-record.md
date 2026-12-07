@@ -1,29 +1,38 @@
 # Manual Test Execution Record
 
-**Application:** SauceDemo  
-**Environment:** Not recorded yet  
-**Execution date:** Not started
+**Application:** SauceDemo (https://www.saucedemo.com/)  
+**Environment:** Browser, browser version, and operating system not recorded  
+**Execution date:** Individual execution dates not recorded; results reported on 7 December 2026  
+**Evidence:** Screenshot files have not yet been added to the repository
 
-The cases below are planned. Update each status only after performing the test.
+## Execution results
+
+The statuses below reflect the results reported by the tester during guided manual execution. Observations were reported as none for all cases.
 
 | Test case | Status | Actual result / notes |
 |---|---|---|
-| TC-01 | Not Run | |
-| TC-02 | Not Run | |
-| TC-03 | Not Run | |
-| TC-04 | Not Run | |
-| TC-05 | Not Run | |
-| TC-06 | Not Run | |
-| TC-07 | Not Run | |
-| TC-08 | Not Run | |
-| TC-09 | Not Run | |
-| TC-10 | Not Run | |
-| TC-11 | Not Run | |
+| TC-01 | Passed | Valid login completed; no additional observations reported. |
+| TC-02 | Passed | Invalid-password login was rejected; no additional observations reported. |
+| TC-03 | Passed | Login with both fields empty was rejected; no additional observations reported. |
+| TC-04 | Passed | Inventory page checks completed; no additional observations reported. |
+| TC-05 | Passed | Products were reported sorted by name A–Z; no additional observations reported. |
+| TC-06 | Passed | Products were reported sorted by price, low to high; no additional observations reported. |
+| TC-07 | Passed | Product was reported successfully added to the cart; no additional observations reported. |
+| TC-08 | Passed | Product was reported successfully removed from the cart; no additional observations reported. |
+| TC-09 | Passed | Checkout with empty information fields was reported blocked as expected; no additional observations reported. |
+| TC-10 | Passed | Checkout was reported completed and confirmation displayed; no additional observations reported. |
+| TC-11 | Passed | Logout and unauthenticated inventory access checks were reported successful; no additional observations reported. |
 
 ## Summary
-- Passed: 0
+
+- Passed: 11
 - Failed: 0
 - Blocked: 0
-- Not Run: 11
+- Not Run: 0
 
-**Important:** These counts describe the initial, unexecuted record. Replace them after real test execution. No defects are claimed at this stage.
+## Notes and evidence follow-up
+
+- These results are based on the tester's reported observations; they have not been independently reproduced or observed by a reviewer.
+- No defects were reported during this execution.
+- Add genuine screenshots for the test cases to the repository and link them here when available.
+- Record the browser name/version, operating system, and actual execution dates if those details are still available.
