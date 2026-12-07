@@ -1,93 +1,90 @@
 # Portfolio Test Execution and Review Report
 
 **Review date:** 2026-12-07  
-**Purpose:** Record checks actually performed during the initial portfolio review.
+**Latest successful CI run:** [GitHub Actions run #47831974087](https://github.com/MehdiCheher/Junior-QA-engineer-portfolio/actions/runs/47831974087)  
+**Commit tested:** `cc62e7bc963026af0d8aeb40df4bd41c3e5ee65a`
 
-## Summary
+## 1. Execution summary
 
-| Area | Review status | Result |
+| Area | Result | Details |
 |---|---|---|
-| SQL sample schema and validation queries | Executed locally with SQLite | Completed: all 5 queries ran |
-| Python + pytest API suite | Attempted locally | Blocked: environment could not resolve the external API host |
-| Postman collection | Not executed | Pending an environment with network access and Newman/Postman |
-| Playwright + TypeScript UI suite | Not executed | Pending browser installation and access to SauceDemo |
-| Manual test cases | Not executed | Requires manual browser interaction and observation |
-| GitHub Actions workflow | Added to repository | Workflow file is active, but no workflow run was returned at review time |
+| Python + pytest API tests | **Passed** | 4 passed |
+| Playwright + TypeScript UI tests | **Passed** | 7 passed |
+| Postman + Newman API collection | **Passed** | 8 assertions, 0 failed |
+| SQL validation | **Executed successfully** | All 5 queries ran |
+| Manual testing | **Not yet executed** | Requires a person to follow the manual cases and record observed results |
 
-## 1. SQL validation — executed
+All four automated/SQL jobs in the latest GitHub Actions run completed successfully. The results below are from the workflow logs, not estimated or example output.
 
-The sample schema and fictional data were loaded into an in-memory SQLite database. All five validation queries executed successfully.
+## 2. Python + pytest — 4 passed
 
-Observed query outputs:
+The GitHub Actions runner installed the dependencies and executed the API tests against JSONPlaceholder.
+
+- `test_get_posts_returns_successful_response` — Passed
+- `test_get_existing_post_contains_expected_fields` — Passed
+- `test_get_missing_post_returns_not_found` — Passed
+- `test_create_post_returns_submitted_data` — Passed
+
+**Result:** 4 passed in 0.29 seconds.
+
+The POST endpoint is simulated by JSONPlaceholder; it does not permanently store the created resource.
+
+## 3. Playwright + TypeScript — 7 passed
+
+The GitHub Actions runner installed Chromium and ran the browser automation suite against SauceDemo.
+
+- Valid login — Passed
+- Invalid password feedback — Passed
+- Inventory product cards — Passed
+- Price sorting — Passed
+- Add product to cart — Passed
+- View product in cart — Passed
+- Checkout required-field validation — Passed
+
+**Result:** 7 passed in 4.0 seconds.
+
+These results apply to the Chromium browser and the public demo application at the time of execution. They do not imply coverage of every browser, device, or application behaviour.
+
+## 4. Postman + Newman — 8 assertions passed
+
+Newman imported and executed the Postman collection successfully.
+
+**Result:** 8 assertions executed, 0 failed.
+
+The collection includes checks for:
+- Successful list retrieval and array response
+- Existing post response and required fields
+- Missing post response
+- Simulated post creation and returned submitted values
+
+## 5. SQL validation — 5 queries executed
+
+The sample schema and fictional data were loaded into SQLite. All five validation queries executed.
 
 | Query | Rows returned | Interpretation |
 |---|---:|---|
-| Duplicate email addresses | 1 | The sample data contains one duplicated email value |
+| Duplicate email addresses | 1 | One email value is duplicated in the sample data |
 | Orders without a matching customer | 0 | No orphan order exists in the supplied sample |
 | Invalid quantities or prices | 1 | One sample order has a zero quantity |
-| Stored total differs from calculated total | 1 | One sample order total does not match quantity × unit price |
+| Stored total differs from calculated total | 1 | One sample order total differs from quantity × unit price |
 | Missing customer information | 1 | One sample customer has a missing full name |
 
-These are intentional data-quality examples in the fictional practice dataset, not defects discovered in a real business system.
+These are intentionally included data-quality examples in the fictional practice dataset, not defects discovered in a real business system.
 
-## 2. Python + pytest API suite — attempted, blocked by network
+## 6. Manual testing — pending
 
-The four pytest tests were collected and attempted. Each test stopped while trying to connect to `https://jsonplaceholder.typicode.com`.
+The manual test cases have not yet been executed and remain marked **Not Run** in `01-manual-testing/execution-record.md`.
 
-The execution environment returned a DNS name-resolution error for `jsonplaceholder.typicode.com`. Therefore:
-- The four tests did **not** reach the API.
-- Their assertions were **not** evaluated against real API responses.
-- The result is classified as **Blocked by environment/network**, not as four confirmed application or assertion failures.
+To complete this section, manually follow the cases on SauceDemo, record the date and browser, compare actual behaviour with expected behaviour, and update each case only after observing the result. Any bug report must describe an issue actually reproduced.
 
-Environment during this attempt:
-- Python 3.13.5
-- pytest 9.0.2
-- Requests 2.32.5
+## 7. Environment note
 
-Re-run from a computer with internet access:
+An initial local pytest attempt in the restricted review environment could not resolve the external JSONPlaceholder hostname. That local attempt was blocked by network/DNS access and did not evaluate the assertions. The subsequent GitHub Actions run had network access and successfully executed all four pytest tests.
 
-```bash
-cd 04-python-pytest
-python -m pip install -r requirements.txt
-python -m pytest -v
-```
+An early CI attempt also exposed a setup issue: `npm ci` requires a lockfile, which the project did not yet contain. The workflow was corrected to use `npm install`; the later full CI runs passed.
 
-## 3. Postman collection — pending
+## 8. Conclusion
 
-The collection file was fetched from GitHub and parsed as valid JSON. This validates the collection's JSON syntax only; it does not prove that its requests or Postman test scripts pass.
+The automated API and UI suites have been executed successfully in GitHub Actions, the Postman collection has passed all eight assertions, and the SQL validation queries have run successfully.
 
-Run it in Postman by importing `02-api-testing/JSONPlaceholder-Portfolio.postman_collection.json`, then send each request. Alternatively, use Newman after installing it:
-
-```bash
-npm install --global newman
-newman run 02-api-testing/JSONPlaceholder-Portfolio.postman_collection.json
-```
-
-## 4. Playwright + TypeScript — pending
-
-The test files and configuration are present in the repository. Browser tests have not yet been executed in this review environment. Run them on a computer with internet access:
-
-```bash
-cd 03-playwright-typescript
-npm install
-npx playwright install
-npx playwright test
-```
-
-Record the actual report and investigate any failures before describing the suite as passing.
-
-## 5. Manual testing — pending
-
-Manual test cases have not been executed. Use the current SauceDemo application, record the browser and date, and update `01-manual-testing/execution-record.md` only after observing each result.
-
-## 6. Continuous integration
-
-A GitHub Actions workflow is available at `.github/workflows/qa-portfolio-checks.yml`. It is configured to run the Python API tests, Newman collection, Playwright UI tests, and SQL validation on pushes and pull requests.
-
-At the time of this report, the GitHub Actions workflow was visible and active, but the repository returned no workflow-run records. Therefore, no CI pass/fail result is claimed. Check the repository's **Actions** tab after a push or use the workflow's manual run option if enabled.
-
-## Conclusion and next actions
-
-The SQL examples have been executed successfully as SQL statements, and the Postman collection JSON is syntactically valid. The Python API test run was blocked by DNS/network restrictions. Postman, Playwright, and manual execution remain pending.
-
-This report deliberately separates completed checks from blocked and pending work. Do not present the unexecuted suites as passing in a CV or interview. After the pending runs are completed, update this report with the real run date, environment, totals, and evidence.
+The remaining portfolio activity is manual test execution and evidence capture. Until that is completed, the manual test section should continue to show Not Run. No real application defects are claimed by this report.
