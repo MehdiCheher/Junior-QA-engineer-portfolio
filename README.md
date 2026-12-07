@@ -25,7 +25,7 @@ I have completed learning courses in Python, JavaScript, TypeScript, and SQL thr
 
 ## Test execution and review
 
-See the [QA portfolio execution and review report](./QA-REVIEW.md) for the checks completed, blocked, and still pending. The report intentionally does not claim that unexecuted tests passed.
+See the [QA portfolio execution and review report](./QA-REVIEW.md) for the checks completed, blocked, and still pending. The report distinguishes automated CI results from tester-reported manual execution results and notes remaining evidence/environment details.
 
 ## How to review this portfolio
 
@@ -38,7 +38,7 @@ See the [QA portfolio execution and review report](./QA-REVIEW.md) for the check
 
 - All projects in this repository are **personal learning projects**, not commercial client work.
 - The public demo applications and practice API may change or become unavailable.
-- Test execution results are not claimed unless recorded after actual execution. The manual execution log starts with every case marked **Not Run**.
+- Test execution results are recorded in the execution log; manual outcomes are identified as tester-reported and are not presented as independently verified. The manual execution log records 11 tester-reported Passed results; screenshots and full environment details are still to be added.
 - Bug reports are provided as a template; no defects are claimed unless personally reproduced and documented.
 - The SQL dataset is fictional and intended for practice.
 
