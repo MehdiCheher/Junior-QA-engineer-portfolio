@@ -1,0 +1,82 @@
+name: QA Portfolio Checks
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  python-api-tests:
+    name: Python API tests (pytest)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 04-python-pytest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run pytest
+        run: python -m pytest -v
+
+  postman-api-tests:
+    name: Postman API collection (Newman)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Newman
+        run: npm install --global newman
+      - name: Run Postman collection
+        run: newman run 02-api-testing/JSONPlaceholder-Portfolio.postman_collection.json
+
+  playwright-ui-tests:
+    name: UI tests (Playwright)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 03-playwright-typescript
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install dependencies
+        run: npm ci
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run Playwright tests
+        run: npx playwright test
+
+  sql-validation:
+    name: SQL validation examples
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Execute sample schema and validation queries with SQLite
+        run: |
+          python - <<'PY'
+          import sqlite3
+          from pathlib import Path
+
+          connection = sqlite3.connect(":memory:")
+          connection.executescript(Path("05-sql/sample_schema.sql").read_text())
+          queries = Path("05-sql/qa_validation_queries.sql").read_text()
+          statements = [statement.strip() for statement in queries.split(";") if statement.strip()]
+          for number, statement in enumerate(statements, start=1):
+              cursor = connection.execute(statement)
+              rows = cursor.fetchall()
+              print(f"Query {number}: {len(rows)} row(s)")
+              for row in rows:
+                  print("  ", row)
+          connection.close()
+          PY
