@@ -1,8 +1,8 @@
 # Manual Test Execution Record
 
 **Application:** SauceDemo (https://www.saucedemo.com/)  
-**Environment:** Opera GX (exact version not recorded), Windows 11 
-**Evidence:** Screenshot files have not yet been added to the repository
+**Environment:** Browser type: Other; browser: Opera GX (exact version not recorded); operating system: Windows 11
+**Evidence:** Screenshot evidence is available and will be uploaded to the repository
 
 ## Execution results
 
