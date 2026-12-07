@@ -12,7 +12,7 @@
 | Playwright + TypeScript UI tests | **Passed** | 7 passed |
 | Postman + Newman API collection | **Passed** | 8 assertions, 0 failed |
 | SQL validation | **Executed successfully** | All 5 queries ran |
-| Manual testing | **Not yet executed** | Requires a person to follow the manual cases and record observed results |
+| Manual testing | **Reported as passed** | 11 manual test cases reported passed; see execution record for qualification and evidence follow-up |
 
 All four automated/SQL jobs in the latest GitHub Actions run completed successfully. The results below are from the workflow logs, not estimated or example output.
 
@@ -71,11 +71,11 @@ The sample schema and fictional data were loaded into SQLite. All five validatio
 
 These are intentionally included data-quality examples in the fictional practice dataset, not defects discovered in a real business system.
 
-## 6. Manual testing — pending
+## 6. Manual testing — tester-reported results
 
-The manual test cases have not yet been executed and remain marked **Not Run** in `01-manual-testing/execution-record.md`.
+The tester has reported completing all 11 manual test cases on SauceDemo, with 11 Passed, 0 Failed, and 0 Blocked. The results are recorded in `01-manual-testing/execution-record.md`.
 
-To complete this section, manually follow the cases on SauceDemo, record the date and browser, compare actual behaviour with expected behaviour, and update each case only after observing the result. Any bug report must describe an issue actually reproduced.
+The execution record identifies these as tester-reported outcomes, not independently reproduced or reviewer-observed results. Browser name/version, operating system, and individual execution dates were not recorded. Screenshot evidence has not yet been added to the repository. Add genuine screenshots and the missing environment details when available. No defects were reported.
 
 ## 7. Environment note
 
