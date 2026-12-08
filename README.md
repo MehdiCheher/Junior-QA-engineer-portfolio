@@ -8,7 +8,7 @@ I am an aspiring Junior QA Engineer with a Mechatronics Engineering background. 
 
 | Area | Project | What it demonstrates |
 |---|---|---|
-| Manual testing | [SauceDemo test documentation](./01-manual-testing/README.md) | Test planning, scenarios, test cases, execution tracking, and bug reporting |
+| Manual testing | [SauceDemo test documentation](./01-manual-testing/README.md) | Test planning, scenarios, test cases, execution tracking, screenshot evidence, and bug reporting |
 | API testing | [JSONPlaceholder with Postman](./02-api-testing/README.md) | HTTP methods, status codes, response validation, and request bodies |
 | UI automation | [Playwright + TypeScript](./03-playwright-typescript/README.md) | Browser automation, locators, assertions, and test configuration |
 | API automation | [Python + pytest](./04-python-pytest/README.md) | Automated API checks using Requests and pytest |
@@ -25,11 +25,11 @@ I have completed learning courses in Python, JavaScript, TypeScript, and SQL thr
 
 ## Test execution and review
 
-See the [QA portfolio execution and review report](./QA-REVIEW.md) for the checks completed, blocked, and still pending. The report distinguishes automated CI results from tester-reported manual execution results and notes remaining evidence/environment details.
+See the [QA portfolio execution and review report](./QA-REVIEW.md) for the checks completed, blocked, and still pending. The report distinguishes automated CI results from tester-reported manual execution results.
 
 ## How to review this portfolio
 
-1. Start with the manual testing project to see how requirements are translated into scenarios and test cases.
+1. Start with the manual testing project to see how requirements are translated into scenarios and test cases, with screenshots linked from the execution record.
 2. Review the Postman collection and automated API tests.
 3. Explore the Playwright UI tests and their assertions.
 4. Review the SQL sample schema and validation queries.
@@ -38,7 +38,7 @@ See the [QA portfolio execution and review report](./QA-REVIEW.md) for the check
 
 - All projects in this repository are **personal learning projects**, not commercial client work.
 - The public demo applications and practice API may change or become unavailable.
-- Test execution results are recorded in the execution log; manual outcomes are identified as tester-reported and are not presented as independently verified. The manual execution log records 11 tester-reported Passed results; screenshots and full environment details are still to be added.
+- Manual execution results are identified as tester-reported; screenshots for all 11 reported test cases are included in the manual-testing evidence folder.
 - Bug reports are provided as a template; no defects are claimed unless personally reproduced and documented.
 - The SQL dataset is fictional and intended for practice.
 
