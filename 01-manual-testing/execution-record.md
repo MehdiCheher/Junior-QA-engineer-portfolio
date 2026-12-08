@@ -1,7 +1,7 @@
 # Manual Test Execution Record
 
 **Application:** SauceDemo (https://www.saucedemo.com/)  
-**Environment:** Opera GX on Windows 11. The exact browser version was not recorded.  
+**Environment:** Opera GX version 157.0.8103.79 on Windows 11.  
 
 ## Execution results
 
