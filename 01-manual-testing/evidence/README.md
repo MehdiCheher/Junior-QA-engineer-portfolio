@@ -1,6 +1,6 @@
 # Manual Testing Evidence
 
-This folder contains screenshots uploaded by the tester as supporting evidence for the 11 manually executed test cases on the SauceDemo practice application.
+This folder contains screenshots I have uploaded as supporting evidence for the 11 manually executed test cases on the SauceDemo practice application.
 
 Each screenshot is linked to its corresponding test case below. The evidence supports the execution record; it does not replace the written steps and results.
 
@@ -24,6 +24,6 @@ Each screenshot is linked to its corresponding test case below. The evidence sup
 
 - Browser: Opera GX
 - Operating system: Windows 11
-- Exact browser version: Not recorded
+- Exact browser version: 157.0.8103.79
 
 See the [test cases](../test-cases.md) and [execution record](../execution-record.md) for the test procedures and reported outcomes.
