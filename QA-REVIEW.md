@@ -1,6 +1,6 @@
 # Portfolio Test Execution and Review Report
 
-**Review date:** 2026-12-07  
+**Review date:** 2026-12-08  
 **Latest successful CI run:** [GitHub Actions run #47831974087](https://github.com/MehdiCheher/Junior-QA-engineer-portfolio/actions/runs/47831974087)  
 **Commit tested:** `cc62e7bc963026af0d8aeb40df4bd41c3e5ee65a`
 
@@ -12,9 +12,9 @@
 | Playwright + TypeScript UI tests | **Passed** | 7 passed |
 | Postman + Newman API collection | **Passed** | 8 assertions, 0 failed |
 | SQL validation | **Executed successfully** | All 5 queries ran |
-| Manual testing | **Reported as passed** | 11 manual test cases reported passed; see execution record for qualification and evidence follow-up |
+| Manual testing | **Tester-reported passed** | 11 test cases reported passed; screenshot files for all 11 cases are uploaded. See the execution record for qualifications. |
 
-All four automated/SQL jobs in the latest GitHub Actions run completed successfully. The results below are from the workflow logs, not estimated or example output.
+All four automated/SQL jobs in the recorded GitHub Actions run completed successfully. The results below are from the workflow logs, not estimated or example output.
 
 ## 2. Python + pytest — 4 passed
 
@@ -73,18 +73,20 @@ These are intentionally included data-quality examples in the fictional practice
 
 ## 6. Manual testing — tester-reported results
 
-The tester has reported completing all 11 manual test cases on SauceDemo, with 11 Passed, 0 Failed, and 0 Blocked. The results are recorded in `01-manual-testing/execution-record.md`.
+The tester reported completing all 11 manual test cases on SauceDemo, with 11 Passed, 0 Failed, and 0 Blocked. The results and links to the corresponding screenshot files are recorded in [execution-record.md](01-manual-testing/execution-record.md).
 
-The execution record identifies these as tester-reported outcomes, not independently reproduced or reviewer-observed results. Browser name/version, operating system, and individual execution dates were not recorded. Screenshot evidence has not yet been added to the repository. Add genuine screenshots and the missing environment details when available. No defects were reported.
+The outcomes are tester-reported; they have not been independently reproduced or observed by a reviewer. The recorded environment is Opera GX on Windows 11. The exact browser version and individual execution dates were not recorded. No defects were reported.
+
+The screenshot directory contains one uploaded PNG file for each of the 11 test cases, in addition to its README. File presence and filenames were checked against the repository listing; the image contents have not been independently visually inspected in this review.
 
 ## 7. Environment note
 
 An initial local pytest attempt in the restricted review environment could not resolve the external JSONPlaceholder hostname. That local attempt was blocked by network/DNS access and did not evaluate the assertions. The subsequent GitHub Actions run had network access and successfully executed all four pytest tests.
 
-An early CI attempt also exposed a setup issue: `npm ci` requires a lockfile, which the project did not yet contain. The workflow was corrected to use `npm install`; the later full CI runs passed.
+An early CI attempt also exposed a setup issue: `npm ci` requires a lockfile, which the project did not yet contain. The workflow was corrected to use `npm install`; the later full CI run passed.
 
 ## 8. Conclusion
 
-The automated API and UI suites have been executed successfully in GitHub Actions, the Postman collection has passed all eight assertions, and the SQL validation queries have run successfully.
+The recorded automated API and UI suites have been executed successfully in GitHub Actions, the Postman collection passed all eight assertions, and the SQL validation queries executed successfully.
 
-The remaining portfolio activity is manual test execution and evidence capture. Until that is completed, the manual test section should continue to show Not Run. No real application defects are claimed by this report.
+The manual test execution record contains 11 tester-reported Passed outcomes, supported by 11 uploaded screenshot files. The manual results should be understood as tester-reported rather than independently verified. No real application defects are claimed by this report.
