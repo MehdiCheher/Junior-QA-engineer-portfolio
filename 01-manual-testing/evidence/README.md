@@ -20,11 +20,10 @@ Expected screenshot filenames:
 - `TC-10-complete-checkout.png`
 - `TC-11-logout.png`
 
-Only screenshots actually captured during testing should be added. If evidence for a test case was not captured, its screenshot should be omitted rather than recreated or represented as existing.
 
 ## Test environment
 
 - Browser: Opera GX
 - Operating system: Windows 11
-- Exact browser version: Not recorded
+
 
