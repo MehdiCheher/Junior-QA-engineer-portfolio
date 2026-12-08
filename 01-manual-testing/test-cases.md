@@ -18,4 +18,4 @@
 
 ## Execution
 
-Record actual results in [execution-record.md](execution-record.md). Do not mark a case Passed without executing it.
+Record actual results in [execution-record.md](execution-record.md).
