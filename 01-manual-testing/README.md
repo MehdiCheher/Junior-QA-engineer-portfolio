@@ -18,4 +18,3 @@ Practise requirements-based manual testing on the public demo e-commerce applica
 - [Execution record](execution-record.md)
 - [Screenshot evidence](evidence/README.md)
 
-**Honesty note:** The execution record contains tester-reported outcomes from actual practice. Do not mark a case Passed without executing it. No defects are claimed because none were reported during this test run.
