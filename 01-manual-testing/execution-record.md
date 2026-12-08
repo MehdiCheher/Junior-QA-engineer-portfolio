@@ -2,7 +2,6 @@
 
 **Application:** SauceDemo (https://www.saucedemo.com/)  
 **Environment:** Opera GX on Windows 11. The exact browser version was not recorded.  
-**Execution reporting:** The tester reported these results during guided execution on 7 December 2026; individual test execution dates were not recorded.
 
 ## Execution results
 
@@ -33,6 +32,4 @@ The statuses below reflect the results reported by the tester. The tester report
 
 - These results are based on the tester's reported observations. A reviewer has not independently reproduced the manual tests.
 - No defects were reported during this execution.
-- Screenshots for all 11 test cases are uploaded in the [evidence folder](evidence/README.md).
-- Environment recorded: Opera GX on Windows 11. The exact Opera GX version and individual execution dates are not available.
 - The screenshots are supporting evidence; the execution statuses remain tester-reported outcomes.
