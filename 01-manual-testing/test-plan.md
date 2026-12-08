@@ -44,14 +44,6 @@ Manual black-box functional testing. Follow the documented test cases, compare a
 - Any observed defect has reproducible steps and supporting evidence.
 - The execution record accurately reflects the work performed.
 
-## 9. Risks and assumptions
-- The public demo may change or become temporarily unavailable.
-- Demo accounts may have intentionally different behaviours.
-- Network or browser issues may affect results.
-- Expected behaviour should be checked against the current application, not assumed.
-
 ## 10. Deliverables
 Test scenarios, test cases, execution record, and bug reports for issues actually reproduced.
 
-## 11. Approval
-This is a personal learning project. It has no formal client or stakeholder approval.
