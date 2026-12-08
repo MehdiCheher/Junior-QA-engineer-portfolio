@@ -5,7 +5,7 @@
 
 ## Execution results
 
-The statuses below reflect the results reported by the tester. The tester reported no additional observations for any case.
+
 
 | Test case | Status | Actual result / notes | Evidence |
 |---|---|---|---|
@@ -30,6 +30,6 @@ The statuses below reflect the results reported by the tester. The tester report
 
 ## Notes and limitations
 
-- These results are based on the tester's reported observations. A reviewer has not independently reproduced the manual tests.
+- These results are based on my reported observations. A reviewer has not independently reproduced the manual tests.
 - No defects were reported during this execution.
-- The screenshots are supporting evidence; the execution statuses remain tester-reported outcomes.
+- The screenshots are supporting evidence.
