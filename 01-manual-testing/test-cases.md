@@ -14,7 +14,8 @@
 | TC-08 | Remove from cart | 1. Add a product. 2. Open cart. 3. Remove that product. | Product is removed and cart contents update. | Medium |
 | TC-09 | Required checkout fields | 1. Add a product and open checkout. 2. Leave required customer fields empty. 3. Continue. | Checkout does not proceed and validation feedback is shown. | High |
 | TC-10 | Successful checkout | 1. Add a product. 2. Enter valid demo checkout information. 3. Continue. 4. Finish. | Order completion confirmation is displayed. | High |
-| TC-11 | Logout | 1. Open the menu. 2. Select Logout. | User is returned to the login page. | Medium |
+| TC-11 | Logout and session access | 1. Log in and open inventory. 2. Open the menu and select Logout. 3. Verify that the login page is displayed. 4. Try to return to the protected inventory page while logged out. | User is logged out; protected inventory content is not accessible without logging in again. | High |
 
 ## Execution
+
 Record actual results in [execution-record.md](execution-record.md). Do not mark a case Passed without executing it.
