@@ -44,6 +44,6 @@ Manual black-box functional testing. Follow the documented test cases, compare a
 - Any observed defect has reproducible steps and supporting evidence.
 - The execution record accurately reflects the work performed.
 
-## 10. Deliverables
+## 9. Deliverables
 Test scenarios, test cases, execution record, and bug reports for issues actually reproduced.
 
