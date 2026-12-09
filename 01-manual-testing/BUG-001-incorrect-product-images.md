@@ -23,10 +23,10 @@ Each product image should correspond to the product name displayed beside it.
 I have observed that all product images on the inventory page appeared incorrect and did not correspond to their respective product names.
 
 ## Severity
-To be assessed.
+Medium — the incorrect images reduce the accuracy of product information and affect the shopping experience, but do not prevent the user from completing a purchase.
 
 ## Priority
-To be assessed.
+High — the mismatch could mislead customers when choosing products and should be addressed promptly.
 
 ## Evidence
 Screenshot uploaded: [BUG-001-incorrect-products-images.png](evidence/BUG-001-incorrect-products-images.png)
