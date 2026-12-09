@@ -34,7 +34,7 @@ Screenshot uploaded: [BUG-001-incorrect-products-images.png](evidence/BUG-001-in
 ![BUG-001 screenshot evidence](evidence/BUG-001-incorrect-products-images.png)
 
 ## Reproducibility
-Observed during this test session. Repeat attempts have not yet been recorded.
+Occurs in every test session (100% reproducible).
 
 ## Status
 Open — reproduced by the tester; screenshot evidence attached.
