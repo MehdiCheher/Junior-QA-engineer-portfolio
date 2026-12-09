@@ -15,6 +15,7 @@ Practise requirements-based manual testing on the public demo e-commerce applica
 - [Test scenarios](test-scenarios.md)
 - [Test cases](test-cases.md)
 - [Bug report template](bug-report-template.md)
+- [BUG-001 — Incorrect product images](BUG-001-incorrect-product-images.md)
 - [Execution record](execution-record.md)
 - [Screenshot evidence](evidence/README.md)
 
