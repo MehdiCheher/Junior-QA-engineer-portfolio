@@ -23,10 +23,10 @@ Each product image should correspond to the product name displayed beside it.
 I have observed that all product images on the inventory page appeared incorrect and did not correspond to their respective product names.
 
 ## Severity
-To be assessed. The issue affects the accuracy of product visuals; assess its impact before assigning a final severity.
+To be assessed.
 
 ## Priority
-To be assessed based on product impact and the team's release priorities.
+To be assessed.
 
 ## Evidence
 Screenshot uploaded: [BUG-001-incorrect-products-images.png](evidence/BUG-001-incorrect-products-images.png)
@@ -37,7 +37,7 @@ Screenshot uploaded: [BUG-001-incorrect-products-images.png](evidence/BUG-001-in
 Occurs in every test session (100% reproducible).
 
 ## Status
-Open — reproduced by the tester; screenshot evidence attached.
+Open
 
 ## Notes
 This exploratory observation was made using the intentionally problematic `problem_user` demo account. It is separate from the 11 planned manual test cases, which were executed using the standard demo account and reported as Passed.
