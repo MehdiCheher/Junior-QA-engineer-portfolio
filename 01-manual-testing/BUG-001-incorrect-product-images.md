@@ -29,13 +29,15 @@ To be assessed. The issue affects the accuracy of product visuals; assess its im
 To be assessed based on product impact and the team's release priorities.
 
 ## Evidence
-Screenshot pending. The tester will upload the inventory-page screenshot so it can be added here.
+Screenshot uploaded: [BUG-001-incorrect-products-images.png](evidence/BUG-001-incorrect-products-images.png)
+
+![BUG-001 screenshot evidence](evidence/BUG-001-incorrect-products-images.png)
 
 ## Reproducibility
 Observed during this test session. Repeat attempts have not yet been recorded.
 
 ## Status
-Open — reproduced by the tester; screenshot evidence pending.
+Open — reproduced by the tester; screenshot evidence attached.
 
 ## Notes
 This exploratory observation was made using the intentionally problematic `problem_user` demo account. It is separate from the 11 planned manual test cases, which were executed using the standard demo account and reported as Passed.
