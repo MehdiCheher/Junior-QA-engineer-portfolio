@@ -5,7 +5,6 @@
 - Test account: `problem_user`
 - Browser: Opera GX version 157.0.8103.79
 - Operating system: Windows 11
-- Date tested: 2026-12-09
 
 ## Preconditions
 - Open the SauceDemo application.
@@ -21,7 +20,7 @@
 Each product image should correspond to the product name displayed beside it.
 
 ## Actual result
-The tester observed that all product images on the inventory page appeared incorrect and did not correspond to their respective product names.
+I have observed that all product images on the inventory page appeared incorrect and did not correspond to their respective product names.
 
 ## Severity
 To be assessed. The issue affects the accuracy of product visuals; assess its impact before assigning a final severity.
