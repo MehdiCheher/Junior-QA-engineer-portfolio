@@ -31,5 +31,14 @@
 ## Notes and limitations
 
 - These results are based on my reported observations. A reviewer has not independently reproduced the manual tests.
-- No defects were reported during this execution.
+- No defects were reported during the 11 planned test cases executed with the standard demo account.
 - The screenshots are supporting evidence.
+
+
+## Exploratory testing — problem_user
+
+- Observation: All product images on the inventory page appeared not to match their displayed product names.
+- Result: Reproduced by the tester during exploratory testing with the `problem_user` demo account.
+- Bug report: [BUG-001 — Product images do not match product names](BUG-001-incorrect-product-images.md).
+- Screenshot evidence: Pending upload; see the bug report.
+- This exploratory observation is separate from the 11 planned test cases above.
