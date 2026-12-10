@@ -88,4 +88,4 @@ An early CI attempt also exposed a setup issue: `npm ci` requires a lockfile, wh
 
 The recorded automated API and UI suites have been executed successfully in GitHub Actions, the Postman collection passed all eight assertions, and the SQL validation queries executed successfully.
 
-The manual test execution record contains 11 tester-reported Passed outcomes, supported by 11 uploaded screenshot files. The manual results should be understood as tester-reported rather than independently verified. No real application defects are claimed by this report.
+The manual test execution record contains 11 tester-reported Passed outcomes, supported by 11 uploaded screenshot files.
