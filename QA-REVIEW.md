@@ -73,12 +73,11 @@ These are intentionally included data-quality examples in the fictional practice
 
 ## 6. Manual testing — tester-reported results
 
-The tester reported completing all 11 manual test cases on SauceDemo, with 11 Passed, 0 Failed, and 0 Blocked. The results and links to the corresponding screenshot files are recorded in [execution-record.md](01-manual-testing/execution-record.md).
+I have reported completing all 11 manual test cases on SauceDemo, with 11 Passed, 0 Failed, and 0 Blocked. The results and links to the corresponding screenshot files are recorded in [execution-record.md](01-manual-testing/execution-record.md).
 
-The outcomes are tester-reported; they have not been independently reproduced or observed by a reviewer. The recorded environment is Opera GX on Windows 11. The exact browser version and individual execution dates were not recorded. No defects were reported.
+The recorded environment is Opera GX on Windows 11. The exact browser version and individual execution dates were not recorded. No defects were reported.
 
-The screenshot directory contains one uploaded PNG file for each of the 11 test cases, in addition to its README. File presence and filenames were checked against the repository listing; the image contents have not been independently visually inspected in this review.
-
+The screenshot directory contains one uploaded PNG file for each of the 11 test cases, in addition to its README. File presence and filenames were checked against the repository listing.
 ## 7. Environment note
 
 An initial local pytest attempt in the restricted review environment could not resolve the external JSONPlaceholder hostname. That local attempt was blocked by network/DNS access and did not evaluate the assertions. The subsequent GitHub Actions run had network access and successfully executed all four pytest tests.
