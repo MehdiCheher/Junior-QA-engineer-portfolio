@@ -11,7 +11,7 @@ Practise automated API checks using Python, pytest, and Requests against JSONPla
 From the repository root, open the Python project folder:
 
 ```bash
-cd 04-API testing - Python, pytest
+cd "04-API testing - Python, pytest"
 python -m venv .venv
 ```
 
