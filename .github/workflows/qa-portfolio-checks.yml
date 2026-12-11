@@ -37,14 +37,14 @@ jobs:
       - name: Install Newman
         run: npm install --global newman
       - name: Run Postman collection
-        run: newman run 02-api-testing/JSONPlaceholder-Portfolio.postman_collection.json
+        run: newman run 03-api-testing/JSONPlaceholder-Portfolio.postman_collection.json
 
   playwright-ui-tests:
     name: UI tests (Playwright)
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: 03-playwright-typescript
+        working-directory: 02-automation-testing-using-playwright
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
