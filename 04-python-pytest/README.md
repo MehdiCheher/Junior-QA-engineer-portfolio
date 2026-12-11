@@ -4,7 +4,7 @@
 Practise automated API checks using Python, pytest, and Requests against JSONPlaceholder.
 
 ## Requirements
-- Python 3.14.7 or later
+- Python 3.14.7
 - pip
 
 ## Setup
