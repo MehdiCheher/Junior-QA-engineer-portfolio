@@ -15,7 +15,6 @@ python -m venv .venv
 
 Activate the environment, then install dependencies:
 - Windows: `.venv\\Scripts\\activate`
-- macOS/Linux: `source .venv/bin/activate`
 
 ```bash
 pip install -r requirements.txt
