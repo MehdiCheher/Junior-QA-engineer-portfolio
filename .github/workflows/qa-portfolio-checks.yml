@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: 04-python-pytest
+        working-directory: '04-API testing - Python, pytest'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,7 +37,7 @@ jobs:
       - name: Install Newman
         run: npm install --global newman
       - name: Run Postman collection
-        run: newman run 03-api-testing/JSONPlaceholder-Portfolio.postman_collection.json
+        run: newman run '03-API testing - Postman/JSONPlaceholder-Portfolio.postman_collection.json'
 
   playwright-ui-tests:
     name: UI tests (Playwright)
