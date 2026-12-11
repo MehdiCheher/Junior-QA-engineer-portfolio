@@ -10,8 +10,8 @@ I am an aspiring Junior QA Engineer with a Mechatronics Engineering background. 
 |---|---|---|
 | Manual testing | [SauceDemo test documentation](./01-manual-testing/README.md) | Test planning, scenarios, test cases, execution tracking, screenshot evidence, and bug reporting |
 | Automation testing | [Automation Testing Using Playwright](./02-automation-testing-using-playwright/README.md) | Browser automation with Playwright, locators, assertions, and test configuration |
-| API testing | [JSONPlaceholder with Postman](./03-api-testing/README.md) | HTTP methods, status codes, response validation, and request bodies |
-| API automation | [Python + pytest](./04-python-pytest/README.md) | Automated API checks using Requests and pytest |
+| API testing — Postman | [JSONPlaceholder with Postman](<./03-API testing - Postman/README.md>) | HTTP methods, status codes, response validation, and request bodies |
+| API testing — Python, pytest | [Python + pytest](<./04-API testing - Python, pytest/README.md>) | Automated API checks using Requests and pytest |
 | Database testing | [SQL validation](./05-sql/README.md) | SELECT, JOIN, grouping, and data-quality checks |
 
 ## Skills and learning
