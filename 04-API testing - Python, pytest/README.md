@@ -4,7 +4,7 @@
 Practise automated API checks using Python, pytest, and Requests against JSONPlaceholder.
 
 ## Requirements
-- Python 3.10 or later
+- Python 3.14.7
 - pip
 
 ## Setup from the command line
@@ -42,10 +42,10 @@ python -m pytest -v
 ```
 
 ## Local execution
-Executed locally in PyCharm on Windows 11:
+Executed locally in PyCharm:
 - 4 passed
 - 0 failed
 
 ## Test coverage
-The tests check successful retrieval, response structure, a missing resource, and simulated resource creation. The POST request is simulated by JSONPlaceholder; it does not permanently save the new resource.
+The tests check successful retrieval, response structure, a missing resource, and simulated resource creation.
 
