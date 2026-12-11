@@ -9,8 +9,8 @@ I am an aspiring Junior QA Engineer with a Mechatronics Engineering background. 
 | Area | Project | What it demonstrates |
 |---|---|---|
 | Manual testing | [SauceDemo test documentation](./01-manual-testing/README.md) | Test planning, scenarios, test cases, execution tracking, screenshot evidence, and bug reporting |
-| API testing | [JSONPlaceholder with Postman](./02-api-testing/README.md) | HTTP methods, status codes, response validation, and request bodies |
-| UI automation | [Playwright + TypeScript](./03-playwright-typescript/README.md) | Browser automation, locators, assertions, and test configuration |
+| Automation testing | [Automation Testing Using Playwright](./02-automation-testing-using-playwright/README.md) | Browser automation with Playwright, locators, assertions, and test configuration |
+| API testing | [JSONPlaceholder with Postman](./03-api-testing/README.md) | HTTP methods, status codes, response validation, and request bodies |
 | API automation | [Python + pytest](./04-python-pytest/README.md) | Automated API checks using Requests and pytest |
 | Database testing | [SQL validation](./05-sql/README.md) | SELECT, JOIN, grouping, and data-quality checks |
 
@@ -30,8 +30,8 @@ See the [QA portfolio execution and review report](./QA-REVIEW.md) for the check
 ## How to review this portfolio
 
 1. Start with the manual testing project to see how requirements are translated into scenarios and test cases, with screenshots linked from the execution record.
-2. Review the Postman collection and automated API tests.
-3. Explore the Playwright UI tests and their assertions.
+2. Explore the Playwright automation project and its assertions.
+3. Review the Postman collection and automated API tests.
 4. Review the SQL sample schema and validation queries.
 
 ## Important project notes
