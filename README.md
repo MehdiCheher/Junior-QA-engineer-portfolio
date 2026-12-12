@@ -1,6 +1,6 @@
 # Junior QA Engineer Portfolio
 
-Welcome! This repository contains personal learning projects that demonstrate my developing skills in manual testing, API testing, UI test automation, Python/pytest, and SQL data validation.
+Welcome! This repository contains my personal learning projects that demonstrate my developing skills in manual testing, API testing, UI test automation, Python/pytest, and SQL data validation.
 
 I am an aspiring Junior QA Engineer with a Mechatronics Engineering background. My previous responsibilities included mechatronic system design, technical problem-solving, project follow-up, and documentation. I am now building practical software testing skills through structured exercises and portfolio projects.
 
