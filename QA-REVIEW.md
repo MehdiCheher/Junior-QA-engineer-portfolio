@@ -12,7 +12,7 @@
 | API Testing — Python, pytest | **Passed** | 4 passed |
 | SQL | **Executed successfully** | All 5 validation queries ran |
 
-All four automated/SQL jobs in the recorded GitHub Actions run completed successfully. The results below are from the workflow logs, not estimated or example output.
+
 
 ## 2. Manual Testing — SauceDemo
 
