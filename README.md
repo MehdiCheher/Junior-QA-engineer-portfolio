@@ -43,4 +43,4 @@ See the [QA portfolio execution and review report](./QA-REVIEW.md) for the final
 
 Mechatronics Engineering graduate (2021). Previous responsibilities included mechatronic system design, technical problem-solving, project follow-up, and documentation.
 
-Languages: Arabic (Native), English (C1), French (A2).
+Languages: Arabic (Native), English (C1), French (B2).
