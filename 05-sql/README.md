@@ -4,8 +4,8 @@
 Demonstrate how SQL can help a tester inspect relational data and identify data-quality problems.
 
 ## Contents
-- `qa_validation_queries.sql`: example validation queries for duplicate emails, orphan orders, invalid quantities/prices, totals, and missing customer fields.
-- `sample_schema.sql`: small illustrative schema and sample data so the queries have a defined structure to run against.
+- `qa_validation_queries.sql`: creates the database tables and inserts fictional sample data.
+- `sample_schema.sql`: contains SQL queries designed to detect data-quality problems.
 
 ## How to use
 1. Open both SQL files in a SQL client that supports standard SQL.
