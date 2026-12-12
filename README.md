@@ -34,7 +34,7 @@ See the [QA portfolio execution and review report](./QA-REVIEW.md) for the check
 3. Review the Postman collection and automated API tests.
 4. Review the SQL sample schema and validation queries.
 
-## Important project notes
+## Important notes
 
 - All projects in this repository are **personal learning projects**, not commercial client work.
 - The public demo applications and practice API may change or become unavailable.
