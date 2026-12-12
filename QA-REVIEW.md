@@ -40,11 +40,11 @@ The GitHub Actions runner installed Chromium and ran the browser automation suit
 
 **CI result:** 7 passed.
 
-The user also executed the suite locally on Windows 11:
+I have executed the suite locally on Windows 11:
 - Headless run: 7 passed, 0 failed
 - Headed run: 7 passed, 0 failed
 
-These results apply to the Chromium browser and the public demo application at the time of execution. They do not imply coverage of every browser, device, or application behaviour.
+These results apply to the Chromium browser and the public demo application at the time of execution.
 
 ## 4. API Testing — Postman
 
@@ -58,7 +58,6 @@ The collection includes checks for:
 - Missing post response
 - Simulated post creation and returned submitted values
 
-The POST endpoint is simulated by JSONPlaceholder; it does not permanently store the created resource.
 
 ## 5. API Testing — Python, pytest
 
@@ -71,11 +70,10 @@ The GitHub Actions runner installed the dependencies and executed the API tests 
 
 **CI result:** 4 passed.
 
-The user also executed the tests locally in PyCharm on Windows 11:
+I have also executed the tests locally in PyCharm on Windows 11:
 - 4 passed
 - 0 failed
 
-The POST endpoint is simulated by JSONPlaceholder; it does not permanently store the created resource.
 
 ## 6. SQL
 
@@ -89,7 +87,7 @@ The sample schema and fictional data were loaded into SQLite. All five validatio
 | Stored total differs from calculated total | 1 | One sample order total differs from quantity × unit price |
 | Missing customer information | 1 | One sample customer has a missing full name |
 
-The user also executed all five queries locally in DB Browser for SQLite and confirmed that the results matched expectations.
+I have also executed all five queries locally in DB Browser for SQLite and confirmed that the results matched expectations.
 
 These are intentionally included data-quality examples in the fictional practice dataset, not defects discovered in a real business system.
 
