@@ -1,8 +1,6 @@
 # Portfolio Test Execution and Review Report
 
 
-**Latest successful CI run:** [GitHub Actions run #47831974087](https://github.com/MehdiCheher/Junior-QA-engineer-portfolio/actions/runs/47831974087)  
-**Commit tested:** `cc62e7bc963026af0d8aeb40df4bd41c3e5ee65a`
 
 ## 1. Execution summary
 
