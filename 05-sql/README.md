@@ -11,6 +11,6 @@ Demonstrate how SQL can help a tester inspect relational data and identify data-
 1. Open both SQL files in a SQL client that supports standard SQL.
 2. Create the sample tables and data using `sample_schema.sql`.
 3. Run the validation queries.
-4. Review returned rows and explain what each query is checking.
+
 
 The sample data is fictional and is provided only for learning.
