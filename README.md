@@ -21,7 +21,7 @@ I am an aspiring Junior QA Engineer with a Mechatronics Engineering background. 
 - **Database:** SQL
 - **Tools practised in portfolio work:** Postman, Playwright, pytest, Git, and GitHub
 
-I have completed learning courses in Python, JavaScript, TypeScript, and SQL through Scrimba. My TypeScript learning did not include the React and Express sections. These courses represent learning, not professional certification or professional QA experience.
+I have completed learning courses in Python, JavaScript, TypeScript, and SQL through Scrimba. These courses represent learning, not professional certification or professional QA experience.
 
 ## Test execution and review
 
