@@ -38,8 +38,6 @@ See the [QA portfolio execution and review report](./QA-REVIEW.md) for the check
 
 - All projects in this repository are **personal learning projects**, not commercial client work.
 - The public demo applications and practice API may change or become unavailable.
-- Manual execution results are identified as tester-reported; screenshots for all 11 reported test cases are included in the manual-testing evidence folder.
-- Bug reports are provided as a template; no defects are claimed unless personally reproduced and documented.
 - The SQL dataset is fictional and intended for practice.
 
 ## Background
