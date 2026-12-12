@@ -89,12 +89,6 @@ I have also executed all five queries locally in DB Browser for SQLite and confi
 
 These are intentionally included data-quality examples in the fictional practice dataset, not defects discovered in a real business system.
 
-## 7. Environment note
-
-An initial local pytest attempt in the restricted review environment could not resolve the external JSONPlaceholder hostname. That local attempt was blocked by network/DNS access and did not evaluate the assertions. The subsequent GitHub Actions run had network access and successfully executed all four pytest tests.
-
-An early CI attempt also exposed a setup issue: `npm ci` requires a lockfile, which the project did not yet contain. The workflow was corrected to use `npm install`; the later full CI run passed.
-
-## 8. Conclusion
+## 7. Conclusion
 
 The recorded automated API and UI suites have been executed successfully in GitHub Actions. The Postman collection passed all eight assertions, the five SQL validation queries executed successfully, and the manual test execution record contains 11 tester-reported Passed outcomes supported by 11 uploaded screenshot files.
