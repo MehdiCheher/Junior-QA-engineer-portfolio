@@ -25,8 +25,7 @@ I have completed learning courses in Python, JavaScript, TypeScript, and SQL thr
 
 ## Test execution and review
 
-See the [QA portfolio execution and review report](./QA-REVIEW.md) for the checks completed, blocked, and still pending. The report distinguishes automated CI results from tester-reported manual execution results.
-
+See the [QA portfolio execution and review report](./QA-REVIEW.md) for the final review.
 ## How to review this portfolio
 
 1. Start with the manual testing project to see how requirements are translated into scenarios and test cases, with screenshots linked from the execution record.
